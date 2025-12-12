@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# R
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+
+# Data
+/input_data/
+
+# Generated Output / Artifacts
+/output/
+/output_rf_kmeans/
+output for novelty.txt
+output for reproduction.txt
+
+# OS system files
+.DS_Store
+Thumbs.db
